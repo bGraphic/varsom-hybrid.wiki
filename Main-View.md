@@ -5,7 +5,7 @@ The list could start with a section for favorites and then an alphabetical list 
 
 Inspiration from Google Map (and others I guess):
 
-[[images/google-main-view-inspo.PNG]]
+[[images/google-main-view-inspo.PNG | width=300px]]
 
 
 
