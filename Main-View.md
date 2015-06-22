@@ -4,6 +4,7 @@ Instead of a full map, show a portion of the map (centered on the users location
 The list could start with a section for favorites and then an alphabetical list of the counties.
 
 Inspiration from Google Map (and others I guess):
+[[gfx/google-main-view-inspo.PNG]]
 
 
 
