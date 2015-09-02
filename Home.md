@@ -10,7 +10,7 @@ A place to put sketches and ideas for the ux of the app.
   * Section for favorites
   * Followed by all counties/avalance regions.
   
-[[images/main-view-sketch.PNG | width=300px]]
+[[images/main-view-sketch.jpg | width=300px]]
 
 # Map View
 * Tab on top to switch between Counties and Avalanche regions view.
@@ -20,7 +20,7 @@ A place to put sketches and ideas for the ux of the app.
 * A single county/avalanche row with selected area information.
   * Initialized with the area of the users's current location. If none: hide.
   
-[[images/map-view-sketch.PNG | width=300px]]
+[[images/map-view-sketch.jpg | width=300px]]
 
 # County View
 * Simple list of municipalities similar to the counties list.
