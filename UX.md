@@ -2,30 +2,38 @@
 A place to put sketches and ideas for the ux of the app.
 * [[ Ideas | Ideas ]]
 
-# Main View
-* Tab on top to switch between Counties and Avalanche regions view.
-* Map view centered on the user's location, or middle of norway (a suitable place) if user denies location privilige.
-  * Tap on map takes the user to Map View
-* List view of counties/avalanche regions.
-  * Section for favorites
-  * Followed by all counties/avalance regions.
-  
-[[images/main-view-sketch.jpg | width=300px]]
+# Home View - Flood/Landslide
+** Release 1 - County **
+* Tab to switch between Flood/Landslide and Avalanche view.
+* Map centered on the user's location, or middle of norway (a suitable place) if user denies location privilige.
+* List of counties with section header "Counties".
+  * Sort decending by countyID
+  * On tap show three day warning level for flood and landslide seperate.
 
-# Map View
-* Tab on top to switch between Counties and Avalanche regions view.
-  * Unsure how to navigate back. It might be easier to have simple navigation header with back button.
-* Map view centered on the user's location, or middle of norway (a suitable place) if user denies location privilige.
-  * Should maybe be zoomed out more than on Main View
-* A single county/avalanche row with selected area information.
+** Release 4 - Favorites **
+* List of favorite counties and municipalities with section header "Favorites".
+  * Above the list from release 1.
+  * Same design as county list from release 1.
+  
+# Home View [Map] - Flood/Landslide
+** Release 1 - County **
+* Map view centered on the user's location, or middle of norway (a suitable place) if user denies location privilige or is not in Norway.
+* A button to toogle between whole of Norway and user location.
+  * If no user location only show button for whole of Norway when user has done some interaction.
+* Infomation about selected county as when row is tappen in Home View.
   * Initialized with the area of the users's current location. If none: hide.
   
-[[images/map-view-sketch.jpg | width=300px]]
+# County View - Flood/Landslide
+** Release 1 - County **
+* List of municipalities with same design as list for counties in Home View.
 
-# County View
-* Simple list of municipalities similar to the counties list.
+** Release 4 - Favorites **
+* Add list of favorite municipalities similar as Home View.
 
-Could later be more similar to Main View, with a possibility to choose municipality on a map.
+** Bonus **
+* A map in a similar way as Home View.
+  
+[[images/app.png]]
 
-# Detailed View
+# Municipality View - Flood/Landslide
 To be done: https://huboard.com/bGraphic/varsom-apps#/issues/83528191
